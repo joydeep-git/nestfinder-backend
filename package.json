@@ -41,6 +41,6 @@
     "firebase": "^11.0.2",
     "jsonwebtoken": "^9.0.2",
     "mongodb": "^6.10.0",
-    "mongoose": "^8.9.5"
+    "mongoose": "^8.24.12"
   }
 }
